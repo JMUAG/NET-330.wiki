@@ -26,5 +26,6 @@
 - Access list allows you to define which internal IP can be used by the Public IP pool
 - Access-list 1 permit 192.168.0.0 0.0.0.255
 - Basically you have to allow the access-list 1 address to be translated to the PAT IP from pool ‘test’ when going from the private network to the internet. Overload allows the IP tobe used by to 64,000 clients
+- The entire process is similar to DHCP
 - Ip nat inside source list 1 pool test overload
 - After ping to the server, you are able to see the translations by using show ip nat translation
